@@ -25,4 +25,4 @@ project/
 
 ## Authors
 
-[Denys Shcherba](https://github.com/sstrigidae) and Ivan Osadtsiv.
+[Denys Shcherba](https://github.com/sstrigidae) and [Ivan Osadtsiv](https://github.com/noyorez).
